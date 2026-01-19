@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/*.csv
+models/*.pkl
+models/*.h5
+models/*.joblib
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
+.streamlit/secrets.toml
